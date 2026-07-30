@@ -3,7 +3,7 @@
         "phpcompatibility/phpcompatibility-wp": "*"
     },
     "require": {
-        "wp-coding-standards/wpcs": "^2.3",
+        "wp-coding-standards/wpcs": "^3.4",
         "squizlabs/php_codesniffer": "*"
     }
 }
